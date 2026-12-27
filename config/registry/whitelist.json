@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "updatedAt": "2026-10-21T00:00:00.000Z",
+  "addresses": [
+    {
+      "address": "0x00005EA00Ac477B1030CE78506496e8C2dE24bf5",
+      "name": "SeaDrop",
+      "label": "SeaDrop"
+    }
+  ]
+}

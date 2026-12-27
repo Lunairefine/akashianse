@@ -1,0 +1,19 @@
+{
+  "name": "akashianse",
+  "version": "1.0.0",
+  "description": "A terminal-first EVM toolkit inspired by Hand of Naire.",
+  "type": "module",
+  "bin": {
+    "akashianse": "./bin/akashianse.js"
+  },
+  "scripts": {
+    "start": "node ./bin/akashianse.js",
+    "test": "node src/tests/policy.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ethers": "^6.16.0"
+  }
+}

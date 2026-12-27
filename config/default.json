@@ -1,0 +1,28 @@
+{
+  "safety": {
+    "onlyFree": true,
+    "maxGasGwei": 5,
+    "maxMintPerContract": 2,
+    "maxMintPerDay": 10,
+    "dryRunDefault": true,
+    "unknownContractAction": "scan_and_simulate"
+  },
+  "whitelist": {
+    "fastPath": true,
+    "file": "registry/whitelist.json",
+    "deployers": []
+  },
+  "blacklist": {
+    "file": "registry/blacklist.json",
+    "deployers": [],
+    "sinks": [
+      "0x0000000000000000000000000000000000000000",
+      "0x000000000000000000000000000000000000dEaD"
+    ]
+  },
+  "labels": {
+    "store": "labels.json",
+    "logFile": "actions.jsonl",
+    "default": "unknown"
+  }
+}
